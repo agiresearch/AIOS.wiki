@@ -4,6 +4,7 @@
 
 
 ## Agent configuration
+- [x] move agent creation logic from AIOS to OpenAGI
 - [ ] add an agent with more tool callings
 - [ ] add a RAG agent
 - [ ] add a ReAct agent
@@ -19,6 +20,8 @@
   - [x] https://github.com/agiresearch/AIOS/pull/98
   - [x] https://github.com/agiresearch/AIOS/pull/99
 - [ ] add more benchmarks
+- [ ] update the architecture diagram of AIOS
+- [ ] add visualize.py script to visualize agent task execution
 
 
 ## Testing
