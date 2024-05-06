@@ -11,5 +11,6 @@
 ## Agent configuration
 
 ## More examples
+- [x] add evaluation script and add agent-level and request-level evaluation metrics
 
 ## Environment and test case
