@@ -12,5 +12,9 @@
 
 ## More examples
 - [x] add evaluation script and add agent-level and request-level evaluation metrics
+ - [x] https://github.com/agiresearch/AIOS/pull/93
+ - [x] https://github.com/agiresearch/AIOS/pull/96
+ - [x] https://github.com/agiresearch/AIOS/pull/100
+
 
 ## Environment and test case
