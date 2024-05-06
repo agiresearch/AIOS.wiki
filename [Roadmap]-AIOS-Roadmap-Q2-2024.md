@@ -4,10 +4,10 @@
 
 
 ## Agent configuration
-- [] add an agent with more tool callings
-- [] add a RAG agent
-- [] add a ReAct agent
-- [] add an agent with self planning and code interpretation for action execution
+- [ ] add an agent with more tool callings
+- [ ] add a RAG agent
+- [ ] add a ReAct agent
+- [ ] add an agent with self planning and code interpretation for action execution
 
 ## More  & better documentation
 - [x] add evaluation script and add agent-level and request-level evaluation metrics
@@ -18,11 +18,12 @@
   - [x] https://github.com/agiresearch/AIOS/pull/97
   - [x] https://github.com/agiresearch/AIOS/pull/98
   - [x] https://github.com/agiresearch/AIOS/pull/99
+- [ ] add more benchmarks
 
 
 ## Testing
-- [] modify unit test
-- [] add integration test
+- [ ] modify unit test
+- [ ] add integration test
 
 ## Package & Documentation
 - [ ] release OpenAGI and AIOS Python packages
